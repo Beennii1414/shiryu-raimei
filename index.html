@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shiryu Raimei</title>
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@400;600&display=swap)" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">Shiryu Raimei</a>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero" aria-label="Page d’accueil">
+      <!-- Remplacez src par l’URL/chemin de votre image -->
+      <div class="hero-bg" style="--bg:url('images/hero.jpg');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">Shiryu Raimei</h1>
+        <p class="hero-sub">
+          Un ancien pouvoir éveillé dans les ombres. Entre éclairs violets et symboles oubliés,
+          <strong>Shiryu Raimei</strong> incarne une énergie mystique venue d’un autre temps.
+        </p>
+        <a class="btn btn-primary" href="#apropos">Découvrir</a>
+      </div>
+      <button class="scroll-down" aria-label="Faire défiler vers le bas">⌄</button>
+    </section>
+
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2>À propos</h2>
+        <p>
+          Présentez l’univers, l’histoire, ou la mission. Ce bloc peut inclure une image, une frise, ou un callout.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="section section-dark">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Rituels</h3>
+            <p>Description concise du service.</p>
+          </article>
+          <article class="card">
+            <h3>Artefacts</h3>
+            <p>Description concise du service.</p>
+          </article>
+          <article class="card">
+            <h3>Consultations</h3>
+            <p>Description concise du service.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galerie" class="section">
+      <div class="container">
+        <h2>Galerie</h2>
+        <div class="masonry">
+          <!-- Placez vos vignettes ici -->
+          <img src="images/galerie-1.jpg" alt="Paysage orageux violet" />
+          <img src="images/galerie-2.jpg" alt="Temple dans la nuit" />
+          <img src="images/galerie-3.jpg" alt="Éclair mystique" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-dark">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" name="contact" netlify>
+          <label>Nom<input name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Shiryu Raimei. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
